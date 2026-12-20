@@ -1,0 +1,31 @@
+body {
+  font-family: Arial;
+}
+
+div {
+  border: 2px solid #b0b0ff;
+  padding: 5px;
+  display: inline-block;
+}
+
+p {
+  display: inline-block;
+  border: 1px solid gray;
+  margin: 0;
+  padding: 3px;
+}
+
+table {
+  background-color: purple;
+  margin-top: 15px;
+}
+th {
+  color: cyan;
+  border: 1px solid cyan;
+  padding: 3px 10px;
+}
+td {
+  color: gold;
+  border: 1px solid cyan;
+  padding: 3px 10px;
+}
